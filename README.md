@@ -14,7 +14,7 @@ A minimalist Android weather widget app that displays forecasts using only color
 ## 主な特徴 / Features
 
 - **文字や天気アイコンなし（色と形のみ）**  
-  晴れ・曇り・雨・雪・台風などの天気を、好みの色と図形でミニマルに表示します。
+  晴れ・曇り・雨・雪などの天気を、好みの色と図形でミニマルに表示します。
 - **2色分割・曜日ドット**  
   天気の変わり目を2色分割で表現し、週末などはドットでひと目で分かります。
 - **豊富な図形とカスタム形状**  
@@ -29,7 +29,7 @@ A minimalist Android weather widget app that displays forecasts using only color
 - **対応環境:** Android 8.0 以上
 
 1. [Releases ページ](https://github.com/Mr-sunaren/color-weather-widget/releases) を開きます。
-2. 最新リリースの **Assets** から **`app-release.apk`** をダウンロードします。
+2. 最新リリースの **Assets** から **`color-weather-v1.0.0.apk`** をダウンロードします。
 3. ダウンロードした APK ファイルを開き、画面の案内に従ってインストールします。  
    （※ Google Play ストア外からのインストールになるため、必要に応じて「不明なアプリのインストール」を許可してください）
 4. ホーム画面を長押しして「ウィジェット」から **カラーウェザー** を追加します。
